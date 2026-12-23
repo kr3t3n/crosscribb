@@ -1,4 +1,3 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import { PlayCircle, Users2, Shield } from 'lucide-react';
 import { Footer } from '../components/Footer';

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { GameSetup } from '../components/GameSetup';
 import { ScoreBoard } from '../components/ScoreBoard';
 import { RoundScoring } from '../components/RoundScoring';

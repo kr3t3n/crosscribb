@@ -1,4 +1,4 @@
-import { GameState, Team, Round } from '../types/game';
+import { Team, Round } from '../types/game';
 
 export const calculateStats = (team: Team, rounds: Round[]): {
   averageScore: number;
