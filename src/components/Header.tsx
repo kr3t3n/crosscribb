@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, PlayCircle, Home } from 'lucide-react';
+import { X, PlayCircle, Home } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 
 export function Header() {

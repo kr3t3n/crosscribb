@@ -1,3 +1,5 @@
+import type { GameMode } from '../types/game';
+
 export const WINNING_SCORE = {
   cribbage: 121,
   crosscrib: 61,
